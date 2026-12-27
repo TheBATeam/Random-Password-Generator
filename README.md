@@ -1,7 +1,7 @@
 # Random-Password-Generator
 It is used for **generating** random **strings** or **password**.  Then you can use this password to either place a **random password** in a login system, or to make a system more secure by changing its password every 20 mins.  And only admin known where the Password file resides in the system.
 
-![Preview](https://i2.wp.com/www.thebateam.org/wp-content/uploads/2018/12/18-1.png?w=750&ssl=1)
+*[Archived image (Preview) formerly on retired thebateam.org - batch-man.com is the next generation of the TheBATeam project]*
 
 # ABOUT PROGRAM:
 Generating **random passwords** is not a difficult task in **batch Programming**. All you need is just a **single variable** that has all possible items that a **Password** can have or we can  **generate password** by repeating those items.
@@ -40,4 +40,4 @@ pause >nul
 goto loop
 ```
 
-[Read Full Article](https://www.thebateam.org/2020/01/random-password-generator-by-kvc-on-request/)
+[Read Full Article](https://batch-man.com) *(Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)*
